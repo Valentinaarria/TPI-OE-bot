@@ -1,0 +1,3 @@
+pytelegrambotapi
+py-telegram-bot-api
+faker
