@@ -1,1 +1,12 @@
 /.idea/*
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+
+# Entorno virtual
+.venv/
+
+# Base de datos local generada
+datos/gestion_bajas.db
+
