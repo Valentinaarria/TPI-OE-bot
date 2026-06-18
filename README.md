@@ -2,6 +2,20 @@
 
 Este proyecto es un bot de Telegram diseñado para automatizar el proceso de solicitud de baja de un servicio. El bot guía al usuario a través de diferentes fases, desde la identificación inicial hasta la coordinación logística para la devolución de equipos, si es necesario.
 
+## Diagramas del proceso
+
+### Proceso actual (AS-IS)
+
+![Diagrama AS-IS](diagramas/tpi-organizacion-as-is.png)
+
+[Descargar/abrir BPM AS-IS](diagramas/tpi-organizacion-as-is.bpm)
+
+### Proceso propuesto
+
+![Diagrama propuesto](diagramas/tpi-organizacion.png)
+
+[Descargar/abrir BPM propuesto](diagramas/tpi-organizacion.bpm)
+
 ## Jerarquía del Proyecto
 
 El proyecto está estructurado en los siguientes directorios:
